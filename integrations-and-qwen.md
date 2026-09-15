@@ -29,4 +29,4 @@ The optional local-model path is an advisory feature, not an analyst replacement
 - Outcomes are bounded: `ANSWER`, `ABSTAIN`, `DENY`, or `ERROR`.
 - The model cannot create evidence or detections, invoke tools, write the database, launch a process, inspect traffic, change the firewall, quarantine files, or remediate a host.
 
-See the [integration hub contract](../integration-hub.md) and [local Qwen advisory contract](../local-model-advisory-contract.md).
+See the [integration hub contract](https://github.com/bartytime4life/MEGALODON/blob/main/docs/integration-hub.md) and [local Qwen advisory contract](https://github.com/bartytime4life/MEGALODON/blob/main/docs/local-model-advisory-contract.md).

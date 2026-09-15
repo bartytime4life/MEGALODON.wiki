@@ -2,16 +2,16 @@
 
 MEGALODON is a local-first, metadata-only network-defense MVP. It accepts tightly bounded observations, produces deterministic detections, records local audit evidence, and offers a read-only dashboard on loopback.
 
-This guide is a navigational layer. The repository's versioned [specification](../../SPECIFICATION.md), [security review](../../SECURITY_REVIEW.md), source, and tests remain authoritative.
+This guide is a navigational layer. The repository's versioned [specification](https://github.com/bartytime4life/MEGALODON/blob/main/SPECIFICATION.md), [security review](https://github.com/bartytime4life/MEGALODON/blob/main/SECURITY_REVIEW.md), source, and tests remain authoritative.
 
 ## Start here
 
-- [Quick start](quick-start.md) - synthetic local run and dashboard
-- [Security boundaries](security-boundaries.md) - non-negotiable safety controls
-- [Operator guide](operator-guide.md) - evidence reading and dashboard use
-- [Integrations and Qwen](integrations-and-qwen.md) - closed workflow map and advisory boundary
-- [Development and validation](development-and-validation.md) - contributor workflow
-- [Roadmap and current limits](roadmap-and-limits.md) - gates before broader use
+- [Quick start](quick-start) - synthetic local run and dashboard
+- [Security boundaries](security-boundaries) - non-negotiable safety controls
+- [Operator guide](operator-guide) - evidence reading and dashboard use
+- [Integrations and Qwen](integrations-and-qwen) - closed workflow map and advisory boundary
+- [Development and validation](development-and-validation) - contributor workflow
+- [Roadmap and current limits](roadmap-and-limits) - gates before broader use
 
 ## Product in one minute
 

@@ -32,4 +32,4 @@ The first run is benign. `--demo-threat` adds synthetic metadata so the UI has d
 .venv/bin/python -m pytest -q
 ```
 
-These commands do not authorize capture, a firewall action, a model request, or a remote listener. For pinned Linux and native Windows evaluation recipes, use the [platform baseline](../platform-baseline.md).
+These commands do not authorize capture, a firewall action, a model request, or a remote listener. For pinned Linux and native Windows evaluation recipes, use the [platform baseline](https://github.com/bartytime4life/MEGALODON/blob/main/docs/platform-baseline.md).

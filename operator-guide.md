@@ -22,4 +22,4 @@ A failed or malformed refresh preserves prior display data but marks it stale. A
 
 IANA port/protocol registrations are context only. They do not prove that a service was observed, safe, malicious, endorsed, or related to a detection. The library has no update or external-network path at runtime.
 
-Use the full [operator and acceptance runbook](../dashboard-operations.md) for safe local acceptance and troubleshooting.
+Use the full [operator and acceptance runbook](https://github.com/bartytime4life/MEGALODON/blob/main/docs/dashboard-operations.md) for safe local acceptance and troubleshooting.

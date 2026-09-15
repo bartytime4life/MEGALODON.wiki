@@ -19,4 +19,4 @@ Native Windows remains an evaluation path until its ACL, SQLite, process-cleanup
 5. Add one versioned, privacy-reviewed adapter at a time.
 6. Obtain environment-specific and independent acceptance before any release or expansion claim.
 
-Review the [open control register](../../SECURITY_REVIEW.md#open-control-register) and [development status](../../README.md#development-status-and-remaining-evidence) before treating an implemented slice as operational authorization.
+Review the [open control register](https://github.com/bartytime4life/MEGALODON/blob/main/SECURITY_REVIEW.md#open-control-register) and [development status](https://github.com/bartytime4life/MEGALODON/blob/main/README.md#development-status-and-remaining-evidence) before treating an implemented slice as operational authorization.

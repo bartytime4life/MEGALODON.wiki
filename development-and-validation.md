@@ -24,4 +24,4 @@ Do not install the capture extra or run an external analyzer merely to execute u
 
 For dashboard changes, run the focused dashboard suites plus the full repository suite. For any change that touches a safety boundary, add explicit refusal and no-side-effect tests.
 
-The full contribution contract is in [CONTRIBUTING.md](../../CONTRIBUTING.md).
+The full contribution contract is in [CONTRIBUTING.md](https://github.com/bartytime4life/MEGALODON/blob/main/CONTRIBUTING.md).

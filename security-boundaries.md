@@ -20,4 +20,4 @@ Planning is deliberately separate from application. The retained `--apply` paths
 
 Fail closed when source identity, input validity, privacy classification, authority, provenance, or safety is ambiguous. Do not weaken these controls to make an integration appear available.
 
-Read the complete [security review](../../SECURITY_REVIEW.md) and [MVP safety invariants](../../SPECIFICATION.md#2-safety-invariants) before changing these boundaries.
+Read the complete [security review](https://github.com/bartytime4life/MEGALODON/blob/main/SECURITY_REVIEW.md) and [MVP safety invariants](https://github.com/bartytime4life/MEGALODON/blob/main/SPECIFICATION.md#2-safety-invariants) before changing these boundaries.
