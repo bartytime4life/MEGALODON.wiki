@@ -1,0 +1,14 @@
+{
+  "pages": {
+    "Home.md": "0230281096fd033f5fb9235a1a8167437e39bd3920df586a55c3a0ff96554768",
+    "_Footer.md": "e0084a4c7f1e24cae277ef20af942839205a90e7dc7c814ac0df237df96357f2",
+    "_Sidebar.md": "4ea530c77b9fb2dc51c78e92d81d6761a088a5b493fd9fdb60dbe9e56b3f801d",
+    "development-and-validation.md": "ecc0465641465edc3cbda8786fa4bb433a0d1561eb4d8938c0bd2d991c4f7376",
+    "integrations-and-qwen.md": "3f2afc070d8cbca8a417d67e59e7e31200e16376d01a7ef7947d1a46b3236bdf",
+    "operator-guide.md": "f2836526145012fd6f35806c714d68fda9035352aaeadf0b5a125f1a3f5e4977",
+    "quick-start.md": "7d699efa63d9fddb6187cb26e5461966690a26d57db1d885b9be17c4257a50d5",
+    "roadmap-and-limits.md": "373552267eba5f8e9c7ae644f7f70c39d8b9d7a597e9dbe75eb51cbedf324d53",
+    "security-boundaries.md": "56772893a59b965f8ba17d5c8ed78bfdd73e2beda4918765fa0194cde0244954"
+  },
+  "schema": "megalodon-wiki-pages-v1"
+}
