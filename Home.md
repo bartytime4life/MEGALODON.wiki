@@ -11,6 +11,8 @@ authoritative.
 
 ## Start here
 
+- [Visual quick start](https://github.com/bartytime4life/MEGALODON/blob/main/docs/gui-quick-start.md) - buttons, checks, downloads, and where to go next
+- [Software downloads](https://github.com/bartytime4life/MEGALODON/blob/main/docs/software-downloads.md) - required runtime and optional tools with official links
 - [Quick start](quick-start) - open an existing checkout without data, or follow the optional synthetic walkthrough
 - [Operator guide](operator-guide) - read Home, Traffic, Findings, Apps, Reports, Evidence, and Help correctly
 - [Security boundaries](security-boundaries) - understand the controls that must remain true
