@@ -1,14 +1,18 @@
 {
   "pages": {
-    "Home.md": "42b32ae0505fe60ce926c5d6910e6fdb923be55e14900dce645d0cf8dd3757b4",
+    "Home.md": "9ca3d2e22ef4540cf4c7e348f44b100ecf8d897a35cb8ed1d3c577d23f9f75e0",
     "_Footer.md": "e0084a4c7f1e24cae277ef20af942839205a90e7dc7c814ac0df237df96357f2",
-    "_Sidebar.md": "4ea530c77b9fb2dc51c78e92d81d6761a088a5b493fd9fdb60dbe9e56b3f801d",
+    "_Sidebar.md": "491ba7bab157fe3de90e598765c8ca0fda25be9db54e82fb7040945613229a1b",
+    "builder-profile.md": "779d8ee824034c21834542bf06f3d98dd7ee08a0ec68ba56a6f6bae9ef1e0583",
     "development-and-validation.md": "4172a2c40cf917178200226ab50632eb4c41d0475384dc00cd27eabaedcdaac1",
-    "integrations-and-qwen.md": "8f1605612c4bf66fd38e6190f717b5e8f7b198c54c446b7a318852d0aae6b4f9",
-    "operator-guide.md": "69fc60338a1b9493ea102c02c7cf84899c2f600c625e0248b69aec7e5b8dd8a7",
-    "quick-start.md": "bea848145ba256e37f2d76589bd13cb61b418e4d9160a2bc87b1feb319f2e95c",
-    "roadmap-and-limits.md": "fc70d176915b9a9422108559831f003aa52ddb9201f234beff4a00b1517d489f",
-    "security-boundaries.md": "5805a3242d40f9c81803b2023f4e360f5ef3339d90f6683fecff2517ce42f036"
+    "engineering-case-studies.md": "781e36d70de35b188930073f8bb5130694f15954a82c4ba49c23d69536bb9aa4",
+    "evidence-index.md": "09b95792c6a0ee194a8d81454e728c0b6413d9364e7ae764623f9496c59625c1",
+    "integrations-and-qwen.md": "4fbf43eca8446061b88c2e48db797f17ec19991ecd027c9f5d94a5fea713a8f8",
+    "operator-guide.md": "cc85ee3296cd39303a1d6b3b1a26595ade138a942d2f55ff3ab0dc6699efc5e6",
+    "quick-start.md": "8bf8d40fac585353d66e8c08a0321f149f90db9f42b2ac641ba5c4a4cb5ed24e",
+    "roadmap-and-limits.md": "7c05e1984f542e5b17f9b03cb34d99f959d1b699b4925efd092091ec0b8cbcdc",
+    "security-boundaries.md": "7f46893da8b95f5bfd8493df47ef56284172ed4b47c8e200666fad0f2b715cf8",
+    "visual-tour.md": "a68730052f7fe21fd2dae897d43839ee8ce2f34966e3336668ef590677d951b9"
   },
   "schema": "megalodon-wiki-pages-v1"
 }
