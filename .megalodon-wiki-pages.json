@@ -1,18 +1,20 @@
 {
   "pages": {
-    "Home.md": "b3dccd987b1b17cf0469e05d62dd6ed591eb8bf606ff771f38ab68d0e0e2eed3",
+    "Home.md": "6aa065a07698d02b405033dbf0c4f61ff23ac3fa8fe2bd5cf8bde06c7c7d8869",
     "_Footer.md": "e0084a4c7f1e24cae277ef20af942839205a90e7dc7c814ac0df237df96357f2",
-    "_Sidebar.md": "491ba7bab157fe3de90e598765c8ca0fda25be9db54e82fb7040945613229a1b",
+    "_Sidebar.md": "76ded5b8504524b3acfd008273ed23e2560efa9b5c4dc24d07e6241fcb852c0b",
     "builder-profile.md": "66794c92f606a0f5c1b4bc2f1144943bb9df2cca1d2a74545da6ec17ef2a34ea",
-    "development-and-validation.md": "5c593dffc574d97ca4180985f1f7e2a38819d53773180edc5c48f30ab71e913c",
+    "development-and-validation.md": "60f61a4e0de7488c4b88e8794b87713a2a18daa8058f57699c0b9b159199752e",
     "engineering-case-studies.md": "5aed2f961173f9420f135c844e0a4120856351067d34879029b0ca8550408852",
-    "evidence-index.md": "98b262e9b6945f359562b989f915e2dbd8e23e4c4ae18d049f2e04bc495d1a84",
-    "integrations-and-qwen.md": "ea8ee6af45fb92498ae8171213fb56db03aeff21782dd820befc2d15579f59bf",
-    "operator-guide.md": "b832fdeb149e2c75b3b03ed42fb6973add7f04a71a897d3f9402885c9dda7e48",
+    "evidence-index.md": "71598e6abd5fd9454ccabb8563bca4524a471fd6dac58065de55d0ae7cb9365f",
+    "integrations-and-qwen.md": "c59670fb049f52faf04b76c1b7c214eadade7dc2fe55dea92824aa08076d95e4",
+    "operator-guide.md": "47495382a2b3a6bb2a041782f477fb5410a00c50444151ff19423f88d34f03af",
+    "practical-applications.md": "b9aa989e6035f50696fe0c0909a72371bef80e05feb9bc20a37a4af0a9be8b49",
     "quick-start.md": "a6054fe5f2d5fc6174371a24be36901c19c875a18fb304eee0b905e6c877081b",
-    "roadmap-and-limits.md": "8a3056b629afa3b200d72f5502e64643f922543e5792013e7f710d39aead02ea",
-    "security-boundaries.md": "1d99c11b115a3a395fd99f72d92f6251ded8065bacc63bb24911e6186bba895f",
-    "visual-tour.md": "01ba5f201bb39f710bee1f943232f30ae11b1d9bfce3c49be398834914e486c0"
+    "roadmap-and-limits.md": "6bcd5d131e18abc7d4779fae19a0d0c611995d2bd6762839f24bc8e7c024fe33",
+    "security-boundaries.md": "fd3d7309269d2839bdf08d145b035c80a040f14a74145a72be6ba828608b00fd",
+    "technical-deep-dive.md": "2b515f5b23a0771427e94c7e70ac6af9b7deed1bd10d021d364917dd95951062",
+    "visual-tour.md": "41eb3af8e3b863d7ae4271819bbbf98df3e5948df1b115c6bfe926b17a99027c"
   },
   "schema": "megalodon-wiki-pages-v1"
 }
