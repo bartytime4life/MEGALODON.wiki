@@ -10,5 +10,6 @@
 * [Development and Validation](development-and-validation)
 * [Roadmap and Current Limits](roadmap-and-limits)
 * [_Sidebar](_Sidebar)
+* [Three investigation journeys](investigation-journeys)
 * [Practical Applications](practical-applications)
 * [Technical Deep Dive](technical-deep-dive)
