@@ -1,21 +1,21 @@
 {
   "pages": {
-    "Home.md": "60a1a8c304a1bc40e0a9c67cf3e6660db54d45f9d9b554670909896aef2fbc05",
+    "Home.md": "d5383b49a22a52680dcadb10a33dc65bc4c202712366de4e6a2dab2f386c31b2",
     "_Footer.md": "e0084a4c7f1e24cae277ef20af942839205a90e7dc7c814ac0df237df96357f2",
     "_Sidebar.md": "83d0ca38bb8baa97dc7782f2e9fc578c0802e0913f4a89009de01b85f5e68485",
-    "builder-profile.md": "167240d73fdfa39e708091c767fd8774a8684a6ed3633fe452f2b08ce090f48d",
-    "development-and-validation.md": "371881a3c38ffbe769fc68dfca0fbca3f7c2713187d517e9fd80cb44174e9bfd",
-    "engineering-case-studies.md": "1dce406b829b8979a061d3670afaea834b3b0de467ae6606ed3082d8bc923591",
-    "evidence-index.md": "195f3d7e2adf7157a1ec5d3cd02bb43d33a674b0de48351c91590aac09e59647",
-    "integrations-and-qwen.md": "decfe8092a41288f79621bd2fd8bacc1e26e15f3aea14d0d21a83ca7d0333732",
-    "investigation-journeys.md": "42309ad734b5d2294edd2206f18fb7c7ea122997b7e6a749f0deab1d1ce80e61",
-    "operator-guide.md": "20f7630b313018337ee2a8b0bab2fe5f6e1a2e36aa118fc29dac6c60336650e1",
-    "practical-applications.md": "74485d0b1a7d00228065b05ceab08e22fd6f0b320aa878cc88b1a6e8b5e29f8f",
-    "quick-start.md": "cebd55a267cc36f6fc0fef3ffb112dc8bad369c0ba8be2ccfe2e0251fb13c9a1",
-    "roadmap-and-limits.md": "61fec8d75341a196b33d8d2392763ece40bdb9f680641f9f14195fd124e3d1a1",
-    "security-boundaries.md": "3924f885679e3ef1faa72a03f636302d541596fa5b01f529f79b768414fd0a94",
-    "technical-deep-dive.md": "2122fc8bb821f2d10d340e6d0398f88b5aa6ad9d8b9901cfe1c83be45c1093cc",
-    "visual-tour.md": "d919a8f4974a5e438acf8c71d32028cd6880b63f1968da94534a5a4ed771a1c5"
+    "builder-profile.md": "366efc2eb5764081d3d85176358e1223fd506e1797047ae7997025a13650a6d3",
+    "development-and-validation.md": "4f4a62162fa1f2b55d91d68dd7e3e83d394aed858f1bc966d88026b089af8491",
+    "engineering-case-studies.md": "b7b919d57540e22931adc1fb9b97c62302bcd0c0584c30248d45c9d80282fd89",
+    "evidence-index.md": "e46b7a15d306cd501f34bc7ee2bd70550277e066731acab7dc9932b7423bee64",
+    "integrations-and-qwen.md": "695234aa4893e1e20daf6e2afcc96cbf214c6479c48673dbf21d42a317dde147",
+    "investigation-journeys.md": "36e2d6dc896d16b129983e66eca8b77424a92897c8becd3599ea6520478c1c4f",
+    "operator-guide.md": "d715e551774a7cd5b6c69c537e14c1af245e0813448440115dfb3c3c6492b6b9",
+    "practical-applications.md": "cfbe679cf261a6699f9d1b1d464a507cda743ee36219754f738f4c80c2a9f5f7",
+    "quick-start.md": "d2851f219999e583df94f4fac8571b69563d4eca528a537af3cf9f4452b52d5f",
+    "roadmap-and-limits.md": "7ca6aa8ecd05ef69beb2fc8b7900da0ff13ea635fd67cf62fb5fabe7ffe43209",
+    "security-boundaries.md": "f969d12b70b16d627c7b6114a0dcd1a545b1838211621b40ab33acfe6521457d",
+    "technical-deep-dive.md": "4b3467af98b829e2916656bb6ff91c947f82ddc1627f2ff0faaa4c034956f160",
+    "visual-tour.md": "d2962ab081c710d07f93665bad9a58e224fae260c824d462dd0b9d0a9f306cd6"
   },
   "schema": "megalodon-wiki-pages-v1"
 }
