@@ -13,3 +13,4 @@
 * [Three investigation journeys](investigation-journeys)
 * [Practical Applications](practical-applications)
 * [Technical Deep Dive](technical-deep-dive)
+* [Visual assets and provenance](visual-assets)
