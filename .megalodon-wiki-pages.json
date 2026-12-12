@@ -1,6 +1,6 @@
 {
   "pages": {
-    "Home.md": "6c4a6b4bd5042471cb754a204fc773b4c2f05a98794d056b66d5af6d882059c0",
+    "Home.md": "20c73dcbd7a280a46784b457a549b905b10e8d2c71e48b8be1a632ef8f302930",
     "_Footer.md": "e0084a4c7f1e24cae277ef20af942839205a90e7dc7c814ac0df237df96357f2",
     "_Sidebar.md": "ab334fc24d3e9d70c216ff1c8c00f4a1f6361ce9ebb973640f4b6cf391df0c38",
     "builder-profile.md": "4941831f8f643d74bba74d37886b1b020c1d0ca960b92f4bcb5efe801ccc46f3",
@@ -14,9 +14,9 @@
     "quick-start.md": "23ee13d25c75e8c290f4331f7305d27bdaddd817315d4907768aaa7c58bdd5e2",
     "roadmap-and-limits.md": "1f39f1ef655eeaf7690e38cf68b97e98f9ead6d0d575db2a8ee4661bd969dd91",
     "security-boundaries.md": "c978a7e7e5e529846029e33e6d13a4ebe2bb5bacf598e3c1686f074582dfe537",
-    "technical-deep-dive.md": "8d398458f15b2781c1b76c7a69ecf5257f6e710b63b6d70d4cd13e15e26cdbd5",
-    "visual-assets.md": "7497ac994ddfb3fd527410fd4215d04aa24c155eeb595a6d0b79226c03cf0ce9",
-    "visual-tour.md": "702fa8b365ed086f8d09de777114c7669431db4e5b78d50f481188aa10be73f2"
+    "technical-deep-dive.md": "1be527f9c917781650b387478bd7c1d29f86fd9fec435360694ec2bc5b9a696b",
+    "visual-assets.md": "abda2523c57e6ebef8c1c220eac216d433e8876f213c8927264517ca39f752b9",
+    "visual-tour.md": "269936a8fec455df21c7f84e10ac55486257a4f269f00c32f19166afe354333f"
   },
   "schema": "megalodon-wiki-pages-v1"
 }
