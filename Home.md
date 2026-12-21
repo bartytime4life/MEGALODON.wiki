@@ -1,5 +1,17 @@
 # MEGALODON Documentation Wiki
 
+**Malware Elimination Gateway And Layered Operations Defense Online Network**
+
+MEGALODON brings network telemetry, intrusion detection and threat intelligence together on your computer. Start with a recorded event. Follow the evidence to a decision you can explain, with or without a local model.
+
+**December 20** · [37 source changes](https://github.com/bartytime4life/MEGALODON/blob/main/docs/current-state.md#december-20-defense-platform) · [Research and integrations](integrations-and-qwen) · [What still needs proof](roadmap-and-limits)
+
+| Your question | First check | Before drawing a conclusion |
+| --- | --- | --- |
+| Why did traffic change? | [Inspect the recording](investigation-journeys) | Compare the same hours and check for missing observations. |
+| Does this advisory apply here? | [Trace the CVE](https://github.com/bartytime4life/MEGALODON/blob/main/docs/cve-records.md) | Verify the local product, release and package version. |
+| Can I rely on this explanation? | [Identify the source](integrations-and-qwen) | Check each claim against the original record. |
+
 **FIELD GUIDE  /  01 Start  ·  02 Investigate  ·  03 Verify**
 
 | [Start here](quick-start) | [Work a case](investigation-journeys) | [Check a claim](evidence-index) |
