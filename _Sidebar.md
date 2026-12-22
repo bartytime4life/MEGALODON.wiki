@@ -4,6 +4,7 @@
 * [Engineering Case Studies](engineering-case-studies)
 * [Evidence Index](evidence-index)
 * [Quick Start](quick-start)
+* [Windows setup and updates](windows)
 * [Security Boundaries](security-boundaries)
 * [Operator Guide](operator-guide)
 * [Integrations and Local AI](integrations-and-qwen)
