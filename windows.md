@@ -18,7 +18,7 @@
 | More than one alert shares a signature | Press Enter on the group to view the retained records. The count spans at most the latest 20 boot alerts. |
 | Source changed, same app opens | Inspect the Start menu target. The monitor runs its own installed Python environment. |
 | A separate app status appears | A local prototype can check both targets. If it staged a build, close the app and reopen from Start. Rules can succeed even when app staging fails. |
-| A Linux command begins with a tilde | Return to the [Windows guide](https://github.com/bartytime4life/MEGALODON/blob/fbf5adb4ea4ce3a06d742e811beb63220513c103/docs/windows-field-guide.md). The Linux manager belongs to another installation. |
+| A Linux command begins with a tilde | Return to the [Windows guide](https://github.com/bartytime4life/MEGALODON/blob/main/docs/windows-field-guide.md). The Linux manager belongs to another installation. |
 
 ## What still needs proof
 

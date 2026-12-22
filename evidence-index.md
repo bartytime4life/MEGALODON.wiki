@@ -1,6 +1,6 @@
 # Evidence Index
 
-[December 22 field review](https://github.com/bartytime4life/MEGALODON/blob/fbf5adb4ea4ce3a06d742e811beb63220513c103/docs/field-review-2026-12-22.md) separates the 0.2.0 setup pin, repository source at `d1ccd0d` and [local Windows evidence](windows#what-still-needs-proof). Use the revision when comparing reports from two installations.
+[December 22 field review](https://github.com/bartytime4life/MEGALODON/blob/main/docs/field-review-2026-12-22.md) separates the 0.2.0 setup pin, repository source at `d1ccd0d` and [local Windows evidence](windows#what-still-needs-proof). Use the revision when comparing reports from two installations.
 
 ## December 22 source
 

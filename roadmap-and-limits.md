@@ -4,7 +4,7 @@
 
 ![Thirteen issues across M02 to M07. Four concern the isolated lab and two concern platform portability.](https://raw.githubusercontent.com/bartytime4life/MEGALODON/c991adcec27ae1529e0cdd1d34fa73a87832aa7c/assets/docs/2026-12-22/open-work.svg)
 
-[All 13 next steps](https://github.com/bartytime4life/MEGALODON/blob/fbf5adb4ea4ce3a06d742e811beb63220513c103/docs/field-review-2026-12-22.md#six-milestones) · [Issue data](https://github.com/bartytime4life/MEGALODON/blob/fbf5adb4ea4ce3a06d742e811beb63220513c103/docs/field-review-2026-12-22.tsv) · [Live milestones](https://github.com/bartytime4life/MEGALODON/milestones)
+[All 13 next steps](https://github.com/bartytime4life/MEGALODON/blob/main/docs/field-review-2026-12-22.md#six-milestones) · [Issue data](https://github.com/bartytime4life/MEGALODON/blob/main/docs/field-review-2026-12-22.tsv) · [Live milestones](https://github.com/bartytime4life/MEGALODON/milestones)
 
 The [Windows update work](https://github.com/bartytime4life/MEGALODON/issues/1701) needs a packaged implementation, a demonstrated recovery path and clean-machine results. The [core receipts](https://github.com/bartytime4life/MEGALODON/issues/1254) need matching revisions across Apple Silicon, Intel and Windows. A successful rule refresh cannot settle either decision.
 
