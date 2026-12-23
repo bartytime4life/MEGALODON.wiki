@@ -1,23 +1,25 @@
 {
   "pages": {
-    "Home.md": "0475660db9e567f2695f34b41859da5baae126344e07648627ba34ce86b1c729",
+    "Home.md": "1303eb2fb7aadb14f8d8cac92c113b7592d6be4040fc4b7cba953b8f1f7ec06e",
     "_Footer.md": "e0084a4c7f1e24cae277ef20af942839205a90e7dc7c814ac0df237df96357f2",
-    "_Sidebar.md": "26c894a0640a5cf3fccdbf341757f4e438a6cbb43003a0a2f2c15cadf3db1246",
+    "_Sidebar.md": "1939ac9432173e6af7c144108c0a58b68c7dbc074f601280c7acf8c6d52289d9",
     "builder-profile.md": "a8f6f11d360b6237176d37229a406529e9d8f166bcc0a8d459dea5f724e3fd42",
-    "development-and-validation.md": "5265e10de733c4d34cdd7098aedb9102fdf5d0d657f6c386043d0c935a2d2997",
+    "development-and-validation.md": "ac4167153e25de6441dabbcb24b67af6e354e22581dce2ee21000c5f6b1d5686",
     "engineering-case-studies.md": "4287a554fb129246244ce6b6f9fb6cecb30458e5df7a09b08f0d0add11e68932",
     "evidence-index.md": "25c5fd5cb9ce4d97e29a114da26e8f64127713a083df7c1514decb675248953c",
-    "integrations-and-qwen.md": "6efc34f0c177ab257ce66964ce29636a396d15594c9c18b30454af5dd544b9c0",
-    "investigation-journeys.md": "c311157bd840c17e9fb41bad01777a92903ce8e756e9404439316665c90bbbb6",
-    "operator-guide.md": "0b7252ca4ec2c72b1bba2f2d5275606458d7ec6a9cbdf8857b04a276cfb217c0",
+    "field-exercises.md": "d115e2d22a7f4978206b8db11f8b1e41eb8493937f96db00a9ec83323ae56b5d",
+    "integrations-and-qwen.md": "3c52fccdbd7fcdd20d42d89e2c529fca731eba515f72d2569ba9a4317f804738",
+    "investigation-journeys.md": "11d5947ec888c53d8014463b9ff6116931bed6d429a0834b688e979edda5e95c",
+    "learning-path.md": "4d6b9f027e777d9efe94159289688e4288be385e82ff4835decf3270aa0ee8ff",
+    "operator-guide.md": "ab80ba84b5ed9b052b0bef94b9a69ca3f0cb196b23ace18057c25b0fb0585fd9",
     "practical-applications.md": "fa88d58b3404001916de27cf9ae8fc5a1bf9f47c3cf4356edc7637276d48e34b",
-    "quick-start.md": "3ba4322ed663f0659c875c221a6a1ec37befc1db93a90331e410670989a270c8",
-    "roadmap-and-limits.md": "73f5a8398d8e82e398948b1466e5f769360baa676f2186417d7730d4983eb7a1",
+    "quick-start.md": "4679bc67a506dc7f52195b0541977a0589550be03283c3592062c936e9539425",
+    "roadmap-and-limits.md": "3bec4ea26e3110141eae9c5a4ccf0aa4b13c88290d5fe52d2406ce39a36ab5a7",
     "security-boundaries.md": "a54f2d48623e7e8005c43a3c054a22577c9006ce3737e687c6d75ae25f993233",
     "technical-deep-dive.md": "8230e65d795aed0e45e5e4cf800a86ce8675b672ba65d7b68441922bbf7f11a6",
-    "visual-assets.md": "e73ec35393b5b1384d541ad2f7955a8da2da4a9249c4b4a658eea008a8c51e2e",
-    "visual-tour.md": "cf2c51c6bc129c803a15de874e8d2b7ff674f2f87537fe2a92e99429039c782f",
-    "windows.md": "862aac03303c2e2e0a69aa224578e99303e4c079964262aca827658dd7a9acfa"
+    "visual-assets.md": "d2e206f8be40525f516a164769611bac66eb19d6c623cf0db559187e86d29dbe",
+    "visual-tour.md": "f2d3d0de0a13b18e5919f976863affc7f10560d99a7a1a61d73fbe8cb51d49e1",
+    "windows.md": "26eceee3697a8429b61267fcbc6026db1e9524dfeb07ce893ae75d16c894a3fe"
   },
   "schema": "megalodon-wiki-pages-v1"
 }
