@@ -10,7 +10,6 @@
 * [Integrations and Local AI](integrations-and-qwen)
 * [Development and Validation](development-and-validation)
 * [Roadmap and Current Limits](roadmap-and-limits)
-* [_Sidebar](_Sidebar)
 * [Field exercises and acceptance](field-exercises)
 * [Three investigation journeys](investigation-journeys)
 * [Learn MEGALODON in 15 steps](learning-path)
